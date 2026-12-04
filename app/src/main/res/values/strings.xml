@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">LexiQuiz</string>
+    <string name="nav_quiz_hub">Quiz Hub</string>
+    <string name="nav_word_bank">Word Bank</string>
+    <string name="hero_badge">BOOK 4 • 402 WORDS</string>
+    <string name="hero_title">Master Essential Vocabulary</string>
+    <string name="hero_subtitle">Interactive multiple-choice drills across meanings, recall, and sentence context.</string>
+    <string name="quick_start_cta">Quick 10-Word Challenge</string>
+    <string name="start_custom_quiz">Start Custom Quiz</string>
+    <string name="section_quiz_mode">Quiz Mode</string>
+    <string name="section_deck_scope">Word Deck</string>
+    <string name="section_session_settings">Session &amp; Audio</string>
+    <string name="label_question_count">Questions</string>
+    <string name="label_show_ipa">Show IPA phonetics</string>
+    <string name="label_auto_pronounce">Auto-pronounce words</string>
+    <string name="cd_pronounce_word">Pronounce vocabulary word</string>
+    <string name="cd_close_quiz">Exit quiz</string>
+    <string name="cd_hero_illustration">Illustrated stack of books and speech bubbles</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="next_question">Next Question</string>
+    <string name="view_results">View Results</string>
+    <string name="exit_dialog_title">Leave current quiz?</string>
+    <string name="exit_dialog_body">Your current round progress will be lost.</string>
+    <string name="exit_dialog_confirm">Leave Quiz</string>
+    <string name="exit_dialog_cancel">Continue</string>
+    <string name="results_title">Round Complete</string>
+    <string name="practice_missed">Practice Missed Words</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_to_hub">Back to Hub</string>
+    <string name="search_words_hint">Search 402 words or definitions…</string>
+    <string name="no_words_found">No matching vocabulary words</string>
+    <string name="no_words_found_tip">Try clearing your search or switching the part filter.</string>
+    <string name="quiz_this_unit">Quiz this Unit</string>
+</resources>

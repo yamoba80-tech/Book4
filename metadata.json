@@ -1,0 +1,6 @@
+{
+  "name": "LexiQuiz",
+  "description": "Interactive multiple-choice vocabulary quiz built from your Book 4 word bank with phonetic guides, sentence context, and audio pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
